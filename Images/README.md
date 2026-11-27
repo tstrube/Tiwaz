@@ -8,6 +8,11 @@
 
 ---
 
+![Tiwaz Detail](Tiwaz_Brass.jpg)
+*Brass faceplate version*
+
+---
+
 ![Tiwaz PCB](PCB_Front.jpg)
 *PCB front*
 
@@ -43,8 +48,13 @@
 
 ---
 
-![Faceplate Aluminium Blue](faceplate_alu_lit_blue.jpg)
-*Aluminium faceplate, blue backlight*
+![Faceplate Aluminium Blank](faceplate_alu_blank.jpg)
+*Blank aluminium faceplate*
+
+---
+
+![Faceplate Gaps](faceplate_gaps.jpg)
+*Faceplate case gaps*
 
 ---
 
